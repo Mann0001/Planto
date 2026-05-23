@@ -1,5 +1,5 @@
 import { reviews } from "@/data/plants";
-import { CurvedGlassCard } from "@/components/ui/CurvedGlassCard";
+import { GlassCard } from "@/components/ui/GlassCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function Testimonials() {
@@ -9,37 +9,33 @@ export function Testimonials() {
 
       <div className="mt-24 grid gap-10 md:grid-cols-3 md:gap-12">
         {reviews.map((review) => (
-          <CurvedGlassCard
+          <GlassCard
             key={review.name}
-            className="h-[38rem] w-[24rem] justify-self-center"
-            shapeWrapperClassName="left-1/2 top-[3rem] h-[100%] w-[88%] -translate-x-1/2"
-            shapeClassName="block h-full w-full object-fill"
-            contentWrapperClassName="flex h-full items-center justify-center"
-            contentClassName="w-[80%] px-6"
+            className="min-h-[16rem] w-full max-w-[25rem] justify-self-center rounded-[3.4rem] px-9 py-10 md:min-h-[17rem]"
           >
-            <div className="flex flex-col">
-              <div className="flex items-center gap-4">
-                <img
-                  src={review.image}
-                  alt={review.name}
-                  className="h-12 w-12 shrink-0 rounded-full object-cover"
-                />
+            <div className="flex items-center gap-5">
+              <img
+                src={review.image}
+                alt={review.name}
+                className="h-14 w-14 shrink-0 rounded-full object-cover"
+              />
 
-                <div>
-                  <h3 className="text-[2rem] font-normal leading-none text-white/82">
-                    {review.name}
-                  </h3>
+              <div>
+                <h3 className="text-2xl font-extrabold leading-none text-[#f2f4ef]">
+                  {review.name}
+                </h3>
 
-                  <p className="mt-1 text-xs tracking-[0.28em] text-yellow-300">★★★★★</p>
-                </div>
+                <p className="mt-1 text-xs tracking-[0.28em] text-yellow-300">
+                  {"\u2605\u2605\u2605\u2605\u2605"}
+                </p>
               </div>
-
-              <p className="mt-8 max-w-[16rem] text-base leading-[1.45] text-white/66">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-              </p>
             </div>
-          </CurvedGlassCard>
+
+            <p className="mt-9 max-w-[20rem] text-base leading-[1.2] text-[#d9ded7]/76">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+            </p>
+          </GlassCard>
         ))}
       </div>
     </section>

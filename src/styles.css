@@ -9,10 +9,13 @@
 }
 
 :root {
-  --background: oklch(0.22 0.04 155);
-  --foreground: oklch(0.98 0.005 150);
-  --primary: oklch(0.78 0.18 145);
-  --border: oklch(1 0 0 / 10%);
+  --background: #182318;
+  --foreground: #d9ded7;
+  --primary: #73bf35;
+  --border: rgba(219, 228, 216, 0.18);
+  --glass: rgba(28, 42, 30, 0.72);
+  --glass-soft: rgba(38, 54, 39, 0.48);
+  --muted: rgba(217, 222, 215, 0.72);
 }
 
 @layer base {
@@ -28,17 +31,17 @@
     margin: 0;
     overflow-x: hidden;
 
-    background-color: #07120a;
+    background-color: var(--background);
     color: var(--color-foreground);
 
     background-image:
-      radial-gradient(circle at top, rgba(72, 255, 114, 0.08), transparent 32%),
+      radial-gradient(circle at top, rgba(115, 191, 53, 0.08), transparent 34%),
       linear-gradient(
         90deg,
-        rgba(77, 255, 136, 0.03) 0%,
+        rgba(115, 191, 53, 0.035) 0%,
         transparent 12%,
         transparent 50%,
-        rgba(77, 255, 136, 0.025) 100%
+        rgba(115, 191, 53, 0.025) 100%
       );
 
     font-family: ui-sans-serif, system-ui, sans-serif;

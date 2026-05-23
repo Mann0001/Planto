@@ -9,10 +9,16 @@ export function FeaturedProduct() {
     <section className="py-16 md:py-20">
       <SectionHeading>Our Best o2</SectionHeading>
 
-      <GlassCard className="mt-[7rem] grid items-center gap-8 overflow-visible rounded-[4rem] px-8 py-12 md:grid-cols-[0.95fr_1.05fr] md:px-16 md:py-16">
-        <img src={plant9} alt="Featured plant" className="-mt-28 md:-ml-14 h-[28rem] w-auto" />
+      <GlassCard className="relative mt-[7rem] min-h-[30rem] overflow-visible rounded-[4rem] px-8 py-12 md:h-[30rem] md:px-16 md:py-16">
+        <div className="relative z-10 md:absolute md:-left-4 md:-top-48">
+          <img
+            src={plant9}
+            alt="Featured plant"
+            className="mx-auto -mt-28 h-[32rem] w-auto md:mt-0 md:h-[41rem]"
+          />
+        </div>
 
-        <div>
+        <div className="relative z-20 md:ml-[45%]">
           <h3 className="max-w-xl text-2xl font-extrabold leading-tight text-white/76 md:text-3xl">
             We Have Small And Best O2 Plants Collection's
           </h3>

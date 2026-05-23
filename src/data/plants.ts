@@ -6,6 +6,7 @@ import plant5 from "@/assets/svgs/plant5.svg";
 import plant6 from "@/assets/svgs/plant6.svg";
 import plant7 from "@/assets/svgs/plant7.svg";
 import plant8 from "@/assets/svgs/plant8.svg";
+import profile1 from "@/assets/svgs/profilePic/profile1.jpg";
 import profile2 from "@/assets/svgs/profilePic/profile2.jpg";
 import profile3 from "@/assets/svgs/profilePic/profile3.jpg";
 import profile4 from "@/assets/svgs/profilePic/profile4.jpg";
@@ -17,6 +18,13 @@ export const featuredPlant = {
   name: "Calathea plant",
   tone: "lime" as PlantTone,
   image: plant1,
+};
+
+export const heroReview = {
+  name: "alena Patel",
+  image: profile1,
+  rating: 5,
+  text: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt...",
 };
 
 export const trendingPlants = [

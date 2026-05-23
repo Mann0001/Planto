@@ -6,7 +6,7 @@ export function OutlineButton({ className, ...props }: ButtonHTMLAttributes<HTML
   return (
     <button
       className={classNames(
-        "inline-flex h-11 min-w-36 items-center justify-center rounded-lg border border-white/75 px-7 text-base font-medium text-white/78 transition hover:bg-white/10 hover:text-white",
+        "inline-flex h-11 min-w-36 items-center justify-center rounded-lg border border-[rgba(217,222,215,0.84)] px-7 text-base font-medium text-[#e2e6df]/85 transition hover:border-primary hover:bg-primary/10 hover:text-[#f4f7f1]",
         className,
       )}
       {...props}
@@ -18,7 +18,7 @@ export function CartButton({ className, ...props }: ButtonHTMLAttributes<HTMLBut
   return (
     <button
       className={classNames(
-        "flex h-10 w-10 items-center justify-center rounded-lg border border-white/60 text-white/75 transition hover:bg-white/10 hover:text-white",
+        "flex h-10 w-10 items-center justify-center rounded-lg border border-[rgba(217,222,215,0.62)] text-[#e2e6df]/80 transition hover:border-primary hover:bg-primary/10 hover:text-[#f4f7f1]",
         className,
       )}
       aria-label="Add to cart"
