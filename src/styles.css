@@ -1,0 +1,81 @@
+@import "tailwindcss" source(none);
+@source "../src";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-border: var(--border);
+}
+
+:root {
+  --background: oklch(0.22 0.04 155);
+  --foreground: oklch(0.98 0.005 150);
+  --primary: oklch(0.78 0.18 145);
+  --border: oklch(1 0 0 / 10%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+
+    background-color: #07120a;
+    color: var(--color-foreground);
+
+    background-image:
+      radial-gradient(circle at top, rgba(72, 255, 114, 0.08), transparent 32%),
+      linear-gradient(
+        90deg,
+        rgba(77, 255, 136, 0.03) 0%,
+        transparent 12%,
+        transparent 50%,
+        rgba(77, 255, 136, 0.025) 100%
+      );
+
+    font-family: ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .section-heading {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.6rem 1.7rem;
+  }
+
+  .section-heading::before,
+  .section-heading::after {
+    content: "";
+    position: absolute;
+    width: 3rem;
+    height: 3rem;
+    border-color: color-mix(in oklab, var(--color-primary) 70%, white 8%);
+    opacity: 0.9;
+  }
+
+  .section-heading::before {
+    left: 0;
+    bottom: 0;
+    border-left-width: 3px;
+    border-bottom-width: 3px;
+    border-bottom-left-radius: 1rem;
+  }
+
+  .section-heading::after {
+    right: 0;
+    top: 0;
+    border-right-width: 3px;
+    border-top-width: 3px;
+    border-top-right-radius: 1rem;
+  }
+}
