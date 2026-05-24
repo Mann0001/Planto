@@ -11,7 +11,7 @@ export function Testimonials() {
         {reviews.map((review) => (
           <GlassCard
             key={review.name}
-            className="min-h-[auto] w-full max-w-full justify-self-center rounded-[2.5rem] px-6 py-8 md:min-h-[16rem] md:max-w-[25rem] md:rounded-[3.4rem] md:px-9 md:py-10 lg:min-h-[17rem]"
+            className="min-h-[auto] max-w-[25rem] justify-self-center rounded-[2.5rem] px-6 py-8 md:min-h-[16rem] md:rounded-[3.4rem] md:px-9 md:py-10 lg:min-h-[17rem]"
           >
             <div className="flex items-center gap-4">
               <img

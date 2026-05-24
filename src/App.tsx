@@ -20,13 +20,13 @@ export function App() {
         }}
       >
         <Navbar />
-        <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8">
           <Hero />
           <TrendingPlants />
         </div>
       </div>
 
-      <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8 overflow-x-hidden">
+      <div className="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-8 overflow-x-hidden">
         <ProductGrid />
         <Testimonials />
         <FeaturedProduct />
