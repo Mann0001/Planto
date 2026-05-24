@@ -62,34 +62,34 @@ export function Hero() {
         <div className="flex items-start justify-end">
           <CurvedGlassCard
             image={featuredPlant.image}
-            className="max-w-[32rem]"
-            imageClassName="top-[-3rem] left-1/2 w-[90%]"
-            contentClassName="justify-end px-[3.6rem] pb-6 pt-[16rem]"
-            minContentHeight="min-h-[34rem]"
+            className="max-w-[40rem]"
+            imageClassName="top-[-3rem] left-1/2 w-[100%]"
+            contentClassName="justify-end px-[3.6rem] pb-6 pt-[20rem]"
+            minContentHeight="min-h-[42rem]"
           >
             <div className="flex h-full flex-col justify-between">
-              <p className="text-sm text-white/60">
+              <p className="text-lg text-white/60">
                 {featuredPlant.eyebrow}
               </p>
 
-              <h2 className="mt-3 whitespace-nowrap text-[2.2rem] leading-[0.92] text-white/80">
+              <h2 className="mt-4 whitespace-nowrap text-[3rem] leading-[0.92] text-white/80">
                 {featuredPlant.name}
               </h2>
 
-              <div className="mt-6 flex items-center justify-between">
-                <OutlineButton className="h-12 w-full max-w-[10rem] rounded-xl text-base">
+              <div className="mt-8 flex items-center justify-between">
+                <OutlineButton className="h-14 w-full max-w-[12rem] rounded-xl text-lg">
                   Buy Now
                 </OutlineButton>
 
                 <button
-                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-white/70 transition hover:bg-white/10 hover:text-white"
+                  className="ml-4 flex h-14 w-14 shrink-0 items-center justify-center rounded-full text-white/70 transition hover:bg-white/10 hover:text-white"
                   aria-label={`View ${featuredPlant.name}`}
                 >
-                  <ChevronRight className="h-7 w-7" />
+                  <ChevronRight className="h-9 w-9" />
                 </button>
               </div>
 
-              <div className="pt-[2rem] flex items-center justify-center gap-3">
+              <div className="pt-[2.5rem] flex items-center justify-center gap-3">
                 <span className="h-1 w-5 rounded-full bg-white/90" />
                 <span className="h-1 w-1 rounded-full bg-white/90" />
                 <span className="h-1 w-1 rounded-full bg-white/90" />
