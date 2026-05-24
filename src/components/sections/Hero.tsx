@@ -62,34 +62,34 @@ export function Hero() {
         <div className="flex items-start justify-end">
           <CurvedGlassCard
             image={featuredPlant.image}
-            className="max-w-[28rem]"
-            imageClassName="top-[-5rem] left-1/2 w-[82%]"
-            contentClassName="justify-end px-[2.5rem] pb-[0.3rem] pt-[19.5rem] -translate-y-[2rem] sm:px-[3rem] md:px-[3.6rem]"
-            minContentHeight="min-h-[32rem]"
+            className="max-w-[32rem]"
+            imageClassName="top-[-3rem] left-1/2 w-[90%]"
+            contentClassName="justify-end px-[3.6rem] pb-6 pt-[16rem]"
+            minContentHeight="min-h-[34rem]"
           >
             <div className="flex h-full flex-col justify-between">
-              <p className="text-sm text-white/60 sm:text-base">
+              <p className="text-sm text-white/60">
                 {featuredPlant.eyebrow}
               </p>
 
-              <div className="mt-3 flex items-center justify-between gap-4 sm:mt-4 sm:gap-10">
-                <h2 className="whitespace-nowrap text-[1.8rem] leading-[0.92] text-white/80 sm:text-[2.2rem] md:text-[2.7rem]">
-                  {featuredPlant.name}
-                </h2>
+              <h2 className="mt-3 whitespace-nowrap text-[2.2rem] leading-[0.92] text-white/80">
+                {featuredPlant.name}
+              </h2>
+
+              <div className="mt-6 flex items-center justify-between">
+                <OutlineButton className="h-12 w-full max-w-[10rem] rounded-xl text-base">
+                  Buy Now
+                </OutlineButton>
 
                 <button
-                  className="translate-x-3 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-white/70 transition hover:bg-white/10 hover:text-white"
+                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-white/70 transition hover:bg-white/10 hover:text-white"
                   aria-label={`View ${featuredPlant.name}`}
                 >
                   <ChevronRight className="h-7 w-7" />
                 </button>
               </div>
 
-              <OutlineButton className="mt-6 h-12 w-full max-w-[10rem] rounded-xl text-base sm:mt-8 sm:w-40 sm:text-lg">
-                Buy Now
-              </OutlineButton>
-
-              <div className="pt-[2rem] flex items-center justify-center gap-3 sm:pt-[3rem]">
+              <div className="pt-[2rem] flex items-center justify-center gap-3">
                 <span className="h-1 w-5 rounded-full bg-white/90" />
                 <span className="h-1 w-1 rounded-full bg-white/90" />
                 <span className="h-1 w-1 rounded-full bg-white/90" />
