@@ -7,11 +7,8 @@ interface CurvedGlassCardProps extends HTMLAttributes<HTMLElement> {
   image?: string;
   imageClassName?: string;
 
-  shapeWrapperClassName?: string;
-  shapeClassName?: string;
-
-  contentWrapperClassName?: string;
   contentClassName?: string;
+  minContentHeight?: string;
 }
 
 export function CurvedGlassCard({
@@ -20,11 +17,8 @@ export function CurvedGlassCard({
   image,
   imageClassName,
 
-  shapeWrapperClassName,
-  shapeClassName,
-
-  contentWrapperClassName,
   contentClassName,
+  minContentHeight = "min-h-[24rem]",
 
   children,
   ...props
@@ -32,29 +26,21 @@ export function CurvedGlassCard({
   return (
     <article
       className={classNames(
-        "relative isolate overflow-visible",
+        "relative isolate overflow-visible min-w-0",
         className,
       )}
       {...props}
     >
-      {/* Background Shape */}
-      <div
-        className={classNames(
-          "absolute",
-          shapeWrapperClassName,
-        )}
-      >
+      {/* Decorative SVG Background - purely visual, scales with container */}
+      <div className="absolute inset-0 z-0 pointer-events-none">
         <img
           src={cardShape}
           alt=""
-          className={classNames(
-            "h-full w-full",
-            shapeClassName,
-          )}
+          className="h-full w-full object-contain"
         />
       </div>
 
-      {/* Plant Image */}
+      {/* Floating Plant Image - can overflow the card */}
       {image && (
         <img
           src={image}
@@ -66,14 +52,13 @@ export function CurvedGlassCard({
         />
       )}
 
-      {/* Content Wrapper */}
+      {/* Responsive Content Container - normal flex/grid layout */}
       <div
         className={classNames(
-          "relative z-20 h-full",
-          contentWrapperClassName,
+          "relative z-20 flex flex-col",
+          minContentHeight,
         )}
       >
-        {/* Content */}
         <div className={contentClassName}>
           {children}
         </div>

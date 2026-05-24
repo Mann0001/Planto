@@ -5,25 +5,25 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export function TrendingPlants() {
   return (
-    <section id="plants-type" className="py-16 md:py-20">
+    <section id="plants-type" className="py-12 md:py-16 lg:py-20">
       <SectionHeading>
         Our Trendy plants
       </SectionHeading>
 
-      <div className="mt-24 space-y-16">
+      <div className="mt-16 space-y-12 md:mt-20 md:space-y-16 lg:space-y-20">
         {trendingPlants.map((plant, index) => {
           const imageFirst = index % 2 === 0;
 
           return (
             <GlassCard
               key={plant.name}
-              className="relative min-h-[22rem] overflow-visible rounded-[5.5rem] px-8 py-12 md:h-[22rem] md:px-20"
+              className="relative min-h-[auto] overflow-visible rounded-[3rem] px-6 py-8 md:min-h-[22rem] md:rounded-[5.5rem] md:px-12 md:py-12 lg:px-20"
             >
               <div
                 className={
                   imageFirst
-                    ? "relative z-10 md:absolute md:bottom-[-4.4rem] md:left-0"
-                    : "relative z-10 md:absolute md:bottom-[-4.4rem] md:right-0"
+                    ? "relative z-10 order-1 mb-8 md:absolute md:bottom-[-4.4rem] md:left-0 md:mb-0"
+                    : "relative z-10 order-1 mb-8 md:absolute md:bottom-[-4.4rem] md:right-0 md:mb-0"
                 }
               >
                 <img
@@ -31,8 +31,8 @@ export function TrendingPlants() {
                   alt={plant.name}
                   className={
                     imageFirst
-                      ? "mx-auto h-[30rem] w-auto md:h-[34rem]"
-                      : "mx-auto h-[28rem] w-auto md:h-[33rem]"
+                      ? "mx-auto h-[18rem] w-auto max-w-full md:h-[30rem] lg:h-[34rem]"
+                      : "mx-auto h-[16rem] w-auto max-w-full md:h-[28rem] lg:h-[33rem]"
                   }
                 />
               </div>
@@ -40,25 +40,25 @@ export function TrendingPlants() {
               <div
                 className={
                   imageFirst
-                    ? "relative z-20 md:ml-[50%] md:pt-10"
-                    : "relative z-20 md:max-w-[33rem] md:pt-10"
+                    ? "relative z-20 order-2 md:ml-[50%] md:pt-10"
+                    : "relative z-20 order-2 md:max-w-[33rem] md:pt-10"
                 }
               >
-                <h3 className="text-[1.65rem] font-semibold leading-tight text-white md:text-[1.85rem]">
+                <h3 className="text-[1.4rem] font-semibold leading-tight text-white md:text-[1.65rem] lg:text-[1.85rem]">
                   {plant.name}
                 </h3>
 
-                <p className="mt-4 max-w-[31rem] text-sm font-normal leading-snug text-white/82">
+                <p className="mt-3 max-w-full text-sm font-normal leading-snug text-white/82 md:mt-4 md:max-w-[31rem]">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit,
                   sed do eiusmod tempor incididunt ut labore et dolore magna aliqua
                 </p>
 
-                <p className="mt-5 text-[1.9rem] font-semibold leading-none text-white">
+                <p className="mt-4 text-[1.5rem] font-semibold leading-none text-white md:mt-5 md:text-[1.9rem]">
                   {plant.price}
                 </p>
 
-                <div className="mt-5 flex items-center gap-5">
-                  <OutlineButton className="h-11 min-w-40 rounded-lg text-lg">
+                <div className="mt-4 flex flex-wrap items-center gap-4 md:mt-5 md:gap-5">
+                  <OutlineButton className="h-11 min-w-[8rem] rounded-lg text-base md:min-w-40 md:text-lg">
                     Explore
                   </OutlineButton>
 

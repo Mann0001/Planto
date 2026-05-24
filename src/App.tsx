@@ -9,7 +9,7 @@ import backgroundImg from "@/assets/svgs/backgroundImage/backgroundImg.jpg";
 
 export function App() {
   return (
-    <main className="min-h-screen overflow-hidden bg-background">
+    <main className="min-h-screen bg-background">
       <div
         className="bg-background pb-28 md:pb-32"
         style={{
@@ -26,7 +26,7 @@ export function App() {
         </div>
       </div>
 
-      <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8 overflow-x-hidden">
         <ProductGrid />
         <Testimonials />
         <FeaturedProduct />

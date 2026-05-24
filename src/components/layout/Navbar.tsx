@@ -5,11 +5,11 @@ const links = ["Home", "Plants Type", "More", "Contact"];
 
 export function Navbar() {
   return (
-    <header className="absolute inset-x-0 top-0 z-50 px-4 py-6 sm:px-8 lg:px-10">
+    <header className="absolute inset-x-0 top-0 z-50 px-4 py-5 sm:px-6 sm:py-6 lg:px-10">
       <nav className="mx-auto flex w-full max-w-[92rem] items-center justify-between">
         <BrandLogo />
 
-        <ul className="hidden items-center gap-12 text-base font-medium text-white/78 lg:flex lg:flex-1 lg:justify-center xl:gap-16">
+        <ul className="hidden items-center gap-8 text-base font-medium text-white/78 lg:flex lg:flex-1 lg:justify-center lg:gap-12 xl:gap-16">
           {links.map((link) => (
             <li key={link}>
               <a
@@ -23,7 +23,7 @@ export function Navbar() {
           ))}
         </ul>
 
-        <div className="flex items-center gap-6 text-white/78 xl:gap-12">
+        <div className="flex items-center gap-4 text-white/78 sm:gap-6 xl:gap-12">
           <button aria-label="Search" className="transition hover:text-white">
             <Search className="h-5 w-5" />
           </button>
